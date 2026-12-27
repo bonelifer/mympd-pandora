@@ -4,6 +4,8 @@ Pick a saved Pandora station in myMPD and listen through MPD. A Python
 service uses Pydora to load stations and FFmpeg to deliver a continuous
 MP3 stream across tracks and playlist batches.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 ## Start the bridge
 
 Use an existing working Pydora config. Compose mounts it read-only and
